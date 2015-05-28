@@ -1,1 +1,3 @@
 * [[AX_CHECK_GL]]
+* [[AX_CHECK_GLU]]
+* [[AX_CHECK_GLUT]]
