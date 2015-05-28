@@ -1,1 +1,1 @@
-Welcome to the autoconf-gl-macros wiki!
+* [[AX_CHECK_GL]]
